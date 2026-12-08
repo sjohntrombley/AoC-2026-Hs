@@ -1,18 +1,11 @@
 module Main where
 
--- import qualified MyLib (someFunc)
+import AoC2026 (Part(..), parseArgs)
+
 import Data.IntMap.Strict (IntMap, empty, foldlWithKey, insertWith)
 import Data.List (foldl1')
 import System.Environment (getArgs)
 import System.Exit (die)
-
-data Part = Part1 | Part2
-
-parseArgs :: [String] -> Either String (Part, String)
-parseArgs ["-1", path_string] = Right (Part1, path_string)
-parseArgs ["-2", path_string] = Right (Part2, path_string)
-parseArgs [part_string, _] = Left $ "Expected -1 or -2 as first argument, got " ++ part_string
-parseArgs args = Left $ "Expected 2 arguments, got " ++ (show $ length args)
 
 part1 :: [Int] -> Int
 part1 ids =
