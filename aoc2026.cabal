@@ -127,6 +127,19 @@ executable day03
 
     default-language: GHC2024
 
+executable day04
+    import:           warnings
+
+    main-is:          Day04.hs
+
+    build-depends:
+        base ^>=4.20.0.0,
+        aoc2026
+
+    hs-source-dirs:   app
+
+    default-language: GHC2024
+
 test-suite aoc2026-test
     -- Import common warning flags.
     import:           warnings
