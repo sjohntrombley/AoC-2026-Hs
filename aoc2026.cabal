@@ -101,27 +101,30 @@ executable day01
     default-language: GHC2024
 
 executable day02
-    -- Import common warning flags.
     import:           warnings
 
-    -- .hs or .lhs file containing the Main module.
     main-is:          Day02.hs
 
-    -- Modules included in this executable, other than Main.
-    -- other-modules:
-
-    -- LANGUAGE extensions used by modules in this package.
-    -- other-extensions:
-
-    -- Other library packages from which modules are imported.
     build-depends:
         base ^>=4.20.0.0,
         aoc2026
 
-    -- Directories containing source files.
     hs-source-dirs:   app
 
-    -- Base language which the package is written in.
+    default-language: GHC2024
+
+executable day03
+    import:           warnings
+
+    main-is:          Day03.hs
+
+    build-depends:
+        base ^>=4.20.0.0,
+        containers,
+        aoc2026
+
+    hs-source-dirs:   app
+
     default-language: GHC2024
 
 test-suite aoc2026-test

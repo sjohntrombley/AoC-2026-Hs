@@ -3,3 +3,4 @@ dist-newstyle/cache
 dist-newstyle/build/x86_64-windows/ghc-9.10.1/aoc2026-0.1.0.0
 dist-newstyle/packagedb/ghc-9.10.1
 inputs
+dist-newstyle
